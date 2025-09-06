@@ -1,7 +1,7 @@
 name: flutgrid
 description: "A Flutter package for building responsive grid layouts with ease."
-version: 0.0.5
-homepage: https:\\flutgrid.netlify.app\
+version: 0.0.6
+homepage: https://flutgrid.netlify.app
 repository: https://github.com/abdulskdesign/FlutGrid
 issue_tracker: https://github.com/abdulskdesign/FlutGrid/issues
 

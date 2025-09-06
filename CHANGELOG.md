@@ -1,3 +1,7 @@
+## 0.0.6
+- ✨ Home Url Fixes
+- 📦 Pubspec Issue Fixes
+
 ## 0.0.5
 - ✨ Git Repo Added
 - 📦 Code Formating

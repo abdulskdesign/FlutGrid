@@ -14,7 +14,7 @@ Works seamlessly on mobile, web, and desktop.
 
 ```yaml
 dependencies:
-  flugrid: ^0.0.5
+  flugrid: ^0.0.6
 ```
 or run:
 
